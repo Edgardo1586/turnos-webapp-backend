@@ -1,0 +1,15 @@
+COMPRA RECOMENDADA PARA ESTADO DE PAGO ONLINE
+
+1) Servidor + Base de datos:
+   Opción recomendada: Render con Web Service Starter + PostgreSQL Basic.
+   Opción alternativa: Railway con PostgreSQL.
+
+2) Dominio opcional:
+   Comprar un .cl en NIC Chile. Ejemplos:
+   - estadopagominero.cl
+   - controlestadopago.cl
+   - sgiestadopago.cl
+
+3) No comprar:
+   - Hosting web tradicional tipo cPanel simple, porque tu programa necesita API + base de datos.
+   - Google Drive/Dropbox para compartir la base .db, porque puede dañarse.

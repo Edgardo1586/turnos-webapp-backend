@@ -1,0 +1,9 @@
+{
+  "api_url": "https://TU-SERVIDOR.onrender.com",
+  "api_key": "PEGAR_API_KEY_AQUI",
+  "client_id": "PC-OFICINA-01",
+  "bases": [
+    {"module": "sondajes", "db_path": "%LOCALAPPDATA%/ControlPozos/pozos.db"},
+    {"module": "movimiento", "db_path": "%LOCALAPPDATA%/EstadoPagoMovimientoTierra/movimiento_tierra.db"}
+  ]
+}
